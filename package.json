@@ -1,7 +1,6 @@
 {
-  "name": "galeriaimagens",
+  "name": "galeria-imagens-premium",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,10 +8,13 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~54.0.18",
-    "expo-status-bar": "~3.0.8",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
-  },
-  "private": true
+    "expo": "~49.0.0",
+    "expo-linear-gradient": "~12.3.0",
+    "react": "18.2.0",
+    "react-native": "0.72.3",
+    "@expo/vector-icons": "^13.0.0",
+    "@types/react": "~18.2.14",
+    "@types/react-native": "~0.72.2",
+    "typescript": "^5.1.3"
+  }
 }
