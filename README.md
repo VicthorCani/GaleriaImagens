@@ -71,3 +71,5 @@ Imagens do App:
 
 <img width="349" height="570" alt="image" src="https://github.com/user-attachments/assets/f911c836-2276-4deb-96f2-d094f53aee9e" />
 <img width="305" height="479" alt="image" src="https://github.com/user-attachments/assets/deb151fc-f1da-43b1-a8ee-3a1d2d2b6a77" />
+<img width="320" height="395" alt="image" src="https://github.com/user-attachments/assets/6ae6e1fa-9849-4f1f-aa22-eb26efd2fb49" />
+
